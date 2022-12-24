@@ -19,3 +19,17 @@
 
 3.3 MORPHOLOGICAL CHART:-
 
+
+|SI.No|SUB-FUNCTIONS|MEANS 01|MEANS 02|MEANS 03|
+|-----|-------------|--------|--------|--------|
+|01|ON & OFF|Switch|Automatically|sensors|
+|02|Indications|voice indication|beep|light|
+|03|Storage of electricity|Battery|Invertor|
+|04|transfer of data|wires|Bluetooth|
+|05|Porting|By lifting|wheels|Machine transfer platforms|
+|06|Moving the crushed cups|Automatically|With hands|
+|07|Motors|Stepper Motors|Servo motors|
+|08|Storing of cups|cylindrical bin|Box shaped bin|sacks|
+|09|crushing of cups|cylindrical weighted plates|Blades|Rollers|
+
+
