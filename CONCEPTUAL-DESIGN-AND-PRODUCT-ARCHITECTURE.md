@@ -11,3 +11,11 @@
 |7||The crushed cups will be stored in the storage box|
 |8||It is user friendly|
 |9||machine automatically turns of when not in use|
+
+3.2 FUNCTION TREE:-
+
+
+(![FUNCMAIN](https://user-images.githubusercontent.com/119867058/209448461-5dee966b-4659-41f0-b89c-764fd1a89996.jpg)
+
+3.3 MORPHOLOGICAL CHART:-
+
