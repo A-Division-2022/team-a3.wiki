@@ -32,4 +32,7 @@
 |08|Storing of cups|cylindrical bin|Box shaped bin|sacks|
 |09|crushing of cups|cylindrical weighted plates|Blades|Rollers|
 
+# 3.4 Concept Generation
+## 3.4.2 concept 1
 
+![git](https://user-images.githubusercontent.com/120017976/209852102-6f6608da-0793-49ee-8e50-281f78ca7415.jpg)
